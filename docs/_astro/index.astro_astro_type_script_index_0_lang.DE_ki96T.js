@@ -1,0 +1,1 @@
+var e=navigator.languages?.length?navigator.languages:[navigator.language||``],t=/^de\b/i.test(e[0]||``)?`de`:`en`;location.replace(`/enaible2/${t}/${location.hash}`);

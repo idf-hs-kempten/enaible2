@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://idf-hs-kempten.github.io/enaible2/de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idf-hs-kempten.github.io/enaible2/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idf-hs-kempten.github.io/enaible2/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idf-hs-kempten.github.io/enaible2/de/"/>
+  </url>
+  <url>
+    <loc>https://idf-hs-kempten.github.io/enaible2/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idf-hs-kempten.github.io/enaible2/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idf-hs-kempten.github.io/enaible2/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idf-hs-kempten.github.io/enaible2/de/"/>
+  </url>
+  <url>
+    <loc>https://idf-hs-kempten.github.io/enaible2/de/leichte-sprache/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idf-hs-kempten.github.io/enaible2/de/leichte-sprache/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idf-hs-kempten.github.io/enaible2/en/easy-read/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idf-hs-kempten.github.io/enaible2/de/leichte-sprache/"/>
+  </url>
+  <url>
+    <loc>https://idf-hs-kempten.github.io/enaible2/en/easy-read/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idf-hs-kempten.github.io/enaible2/de/leichte-sprache/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idf-hs-kempten.github.io/enaible2/en/easy-read/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idf-hs-kempten.github.io/enaible2/de/leichte-sprache/"/>
+  </url>
+  <url>
+    <loc>https://idf-hs-kempten.github.io/enaible2/de/barrierefreiheit/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idf-hs-kempten.github.io/enaible2/de/barrierefreiheit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idf-hs-kempten.github.io/enaible2/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idf-hs-kempten.github.io/enaible2/de/barrierefreiheit/"/>
+  </url>
+  <url>
+    <loc>https://idf-hs-kempten.github.io/enaible2/en/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idf-hs-kempten.github.io/enaible2/de/barrierefreiheit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idf-hs-kempten.github.io/enaible2/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idf-hs-kempten.github.io/enaible2/de/barrierefreiheit/"/>
+  </url>
+</urlset>

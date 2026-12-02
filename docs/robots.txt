@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://idf-hs-kempten.github.io/enaible2/sitemap.xml
